@@ -31,7 +31,7 @@ export const getAllowedOrigins = () => {
     'http://localhost:5173',
     'http://127.0.0.1:3000',
     'http://127.0.0.1:5173',
-    'https://sahulat-frontend-five.vercel.app/'
+    'https://sahulat-frontend-five.vercel.app'
   ]);
   if (env.clientUrl) {
     env.clientUrl.split(',').forEach((o) => {
